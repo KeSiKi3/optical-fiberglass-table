@@ -4,12 +4,14 @@ An interactive, light-up tabletop that responds to touch. When you place your ha
 
 Built for **Fabricate Hack Club** as a **70 × 100 cm** tabletop powered by an **ESP32**.
 
+> **3D CAD Reference:** View the Onshape model here: **[Onshape CAD Model](https://cad.onshape.com/documents/f25eef2366444e6a66fde4ce/w/3cd143da38e105338fdcc929/e/f25cc95332a03fb942e7b7cf)** *(reference only—the final table frame is built from plywood, not 3D printed).*
+
 ---
 
 ## Assembly Guide
 
 1. **Build the Plywood Frame (Reference 3D Model)**
-   Construct the table body out of plywood (`240×120 cm` sheet) to serve as the mounting structure. The 3D models in `hardware/3D models/` are provided for reference only and are not 3D printed for the final build.
+   Construct the table body out of plywood (`240×120 cm` sheet) to serve as the mounting structure. The 3D models in `hardware/3D models/` (and the [Onshape CAD Model](https://cad.onshape.com/documents/f25eef2366444e6a66fde4ce/w/3cd143da38e105338fdcc929/e/f25cc95332a03fb942e7b7cf)) are provided for reference only and are not 3D printed for the final build.
    <img width="1988" height="1330" alt="Screenshot 2026-12-31 014544" src="https://github.com/user-attachments/assets/b51c8f4e-8554-4837-a099-ebcf32922602" />
 2. **Build & Mount the IR Grid**
    Daisy-chain the **IR transmitter PCBs** and **IR receiver PCBs** using their solder pads, then mount them onto the plywood table frame:
@@ -59,7 +61,7 @@ Built for **Fabricate Hack Club** as a **70 × 100 cm** tabletop powered by an *
 ├── development/
 ├── photograph/
 ├── hardware/
-│   ├── 3D models/          # Reference only (not 3D printed for final build)
+│   ├── 3D models/          # Reference only (see Onshape link above)
 │   ├── IR receiver/
 │   │   ├── BOM
 │   │   ├── Gerber file
