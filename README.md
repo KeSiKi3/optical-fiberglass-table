@@ -31,7 +31,7 @@ The project combines electronics, embedded programming, infrared sensing and opt
 - [x] Initial project research
 - [x] Initial PCB design
 - [x] Transmitter PCB completion
-- [ ] Receiver PCB completion
+- [x] Receiver PCB completion
 - [ ] PCB manufacturing
 - [ ] Electronics assembly
 - [ ] Firmware development
