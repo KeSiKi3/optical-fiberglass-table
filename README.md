@@ -1,3 +1,5 @@
+
+
 # Optical Fiber Touch Table
 
 An interactive, light-up tabletop that responds to touch. When you place your hand or an object on the surface, it breaks an invisible grid of infrared beams, letting the table detect the exact spot and illuminate it through strands of optical fiber.
@@ -10,19 +12,25 @@ Built for **Fabricate Hack Club** as a **70 × 100 cm** tabletop powered by an *
 
 1. **3D Print the Frame**
    Print the 3D models from `hardware/3D models/` (plus any plywood/structural parts) to serve as the mounting structure for the table.
-2. **Build & Mount the IR Grid**
+   <img width="1988" height="1330" alt="Screenshot 2026-12-31 014544" src="https://github.com/user-attachments/assets/b51c8f4e-8554-4837-a099-ebcf32922602" />
+3. **Build & Mount the IR Grid**
    Daisy-chain the **IR transmitter PCBs** and **IR receiver PCBs** using their solder pads, then mount them onto the 3D-printed table frame:
    - One length and breadth: **IR transmitter PCBs**
    - Opposite length and breadth: **IR receiver PCBs** (aligned directly across from the transmitters)
-3. **Wire IR Data to the ESP32**
+   - <img width="1252" height="784" alt="Screenshot 2026-12-23 025433" src="https://github.com/user-attachments/assets/4b060cc7-e127-48d1-baeb-228e819d8e3b" /><img width="1448" height="822" alt="Screenshot 2026-12-23 025530" src="https://github.com/user-attachments/assets/fb635540-937f-4f05-82d8-00f689815741" />
+
+
+4. **Wire IR Data to the ESP32**
    Connect the data pins from the chained transmitter and receiver arrays (including the 74HC4067 multiplexers) to the **ESP32**.
-4. **Build & Wire the LED PCBs**
+5. **Build & Wire the LED PCBs**
    Daisy-chain the modular **LED PCBs** together and connect their data pins to the **ESP32**.
-5. **Set Up Power Supply**
+   <img width="1086" height="1036" alt="Screenshot 2026-12-23 025507" src="https://github.com/user-attachments/assets/9de29f7c-3d9e-4eef-b14b-c946345f5e45" />
+
+7. **Set Up Power Supply**
    Connect the **12 V DC adapter** to two **DC-to-DC buck converters** and step down the voltage into two rails:
    - **3.3 V rail** → ESP32, IR transmitter PCBs, and IR receiver PCBs
    - **5 V rail** → LED PCBs
-6. **Flash & Run**
+8. **Flash & Run**
    Double-check all connections (especially that 5 V is not sent to the 3.3 V components), then upload and run the code.
 
 ---
