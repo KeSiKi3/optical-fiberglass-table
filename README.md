@@ -49,8 +49,7 @@ Built for **Fabricate Hack Club** as a **70 × 100 cm** tabletop powered by an *
 | IR RECEIVER MULTIPLEXER | 10 | — | Aliexpress | $5.31 | 74HC4067 SMD multiplexer for receivers |
 | PLYWOOD | 1 | 240×120 cm | Local shop | $18.21 | Body/structure of the table |
 | BLACK EPOXY RESIN PIGMENT | 1 | — | TEMU | $6.88 | Colors the resin black |
-
-**Subtotal (all 15 items):** **$396.59** *(excluding tax/shipping)*
+| **Total** | — | — | — | **$396.59** | *Excludes tax and shipping* |
 
 ---
 
