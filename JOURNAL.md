@@ -506,7 +506,11 @@ I have now completed the initial design of the 3D-printed top section. It took m
 # December 31, 2026 (entry 2): Made a test firmware
 <!-- fabricate:entry 8692 -->
 
-Wrote basic ESP32 firmware to test all the IR transmitters and receivers across the array.
+Wrote the initial ESP32 test firmware specifically to verify the infrared (IR) transmitter and receiver arrays before integrating the LED lighting system. Since the table relies on a dense perimeter grid spaced 1 cm apart to detect touch and object placement, I needed a reliable way to confirm that every beam works cleanly on its own.
+
+The firmware implements sequential scanning across the IR array. Instead of firing all the transmitters at once—which would cause severe optical interference and false readings between neighboring channels—the ESP32 activates one transmitter channel at a time through the shift register driver, then immediately reads the matching receiver channel through the 74HC4067 analog multiplexer. By stepping through each X and Y coordinate in sequence, the code can log baseline signal values and quickly flag any dead diodes, misaligned receivers, or blocked beams over serial. Getting this basic IR diagnostic working gives me a solid foundation to calibrate thresholds before connecting the rest of the hardware.
+
+![](https://fabricate.hackclub-assets.com/0b1b019b4fe863dcc9d61ab084f55a57de52a55c63572656a734e72d704bbf6d/image-png/Screenshot%202026-12-31%20234319.png)
 
 ![](https://fabricate.hackclub-assets.com/0b1b019b4fe863dcc9d61ab084f55a57de52a55c63572656a734e72d704bbf6d/image-png/Screenshot%202026-12-31%20234319.png)
 
