@@ -17,7 +17,7 @@ Built for **Fabricate Hack Club** as a **70 × 100 cm** tabletop powered by an *
    Daisy-chain the **IR transmitter PCBs** and **IR receiver PCBs** using their solder pads, then mount them onto the plywood table frame:
    - One length and breadth: **IR transmitter PCBs**
    - Opposite length and breadth: **IR receiver PCBs** (aligned directly across from the transmitters)
-   <img width="1252" height="784" alt="Screenshot 2026-12-23 025433" src="https://github.com/user-attachments/assets/4b060cc7-e127-48d1-baeb-228e819d8e3b" /><img width="1448" height="822" alt="Screenshot 2026-12-23 025530" src="https://github.com/user-attachments/assets/fb635540-937f-4f05-82d8-00f689815741" />
+   <img width="1252" height="784" alt="Screenshot 2026-12-23 025433" src="https://github.com/user-attachments/assets/4b060cc7-e127-4f05-baeb-228e819d8e3b" /><img width="1448" height="822" alt="Screenshot 2026-12-23 025530" src="https://github.com/user-attachments/assets/fb635540-937f-4f05-b2d8-00f689815741" />
 3. **Wire IR Data to the ESP32**
    Connect the data pins from the chained transmitter and receiver arrays (including the 74HC4067 multiplexers) to the **ESP32**.
 4. **Build & Wire the LED PCBs**
@@ -51,7 +51,11 @@ Built for **Fabricate Hack Club** as a **70 × 100 cm** tabletop powered by an *
 | IR RECEIVER MULTIPLEXER | 10 | — | Aliexpress | $5.31 | 74HC4067 SMD multiplexer for receivers |
 | PLYWOOD | 1 | 240×120 cm | Local shop | $18.21 | Body/structure of the table |
 | BLACK EPOXY RESIN PIGMENT | 1 | — | TEMU | $6.88 | Colors the resin black |
-| **Total** | — | — | — | **$396.59** | *Excludes tax and shipping* |
+| **Parts Subtotal** | — | — | — | **$396.59** | *Excludes shipping* |
+| Shipping — JLCPCB | 1 | — | JLCPCB | $117.05 | PCB shipping cost |
+| Shipping — AliExpress | 4 | $3.00 | AliExpress | $12.00 | Combined AliExpress shipping (4 × $3.00) |
+| Shipping — TEMU | 1 | — | TEMU | $0.00 | Free shipping |
+| **Total** | — | — | — | **$525.64** | *Includes $396.59 parts + $129.05 shipping* |
 
 ---
 
