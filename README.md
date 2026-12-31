@@ -8,11 +8,11 @@ Built for **Fabricate Hack Club** as a **70 × 100 cm** tabletop powered by an *
 
 ## Assembly Guide
 
-1. **3D Print the Frame**
-   Print the 3D models from `hardware/3D models/` (plus plywood structural backing) to serve as the mounting structure for the table.
+1. **Build the Plywood Frame (Reference 3D Model)**
+   Construct the table body out of plywood (`240×120 cm` sheet) to serve as the mounting structure. The 3D models in `hardware/3D models/` are provided for reference only and are not 3D printed for the final build.
    <img width="1988" height="1330" alt="Screenshot 2026-12-31 014544" src="https://github.com/user-attachments/assets/b51c8f4e-8554-4837-a099-ebcf32922602" />
 2. **Build & Mount the IR Grid**
-   Daisy-chain the **IR transmitter PCBs** and **IR receiver PCBs** using their solder pads, then mount them onto the 3D-printed table frame:
+   Daisy-chain the **IR transmitter PCBs** and **IR receiver PCBs** using their solder pads, then mount them onto the plywood table frame:
    - One length and breadth: **IR transmitter PCBs**
    - Opposite length and breadth: **IR receiver PCBs** (aligned directly across from the transmitters)
    <img width="1252" height="784" alt="Screenshot 2026-12-23 025433" src="https://github.com/user-attachments/assets/4b060cc7-e127-48d1-baeb-228e819d8e3b" /><img width="1448" height="822" alt="Screenshot 2026-12-23 025530" src="https://github.com/user-attachments/assets/fb635540-937f-4f05-82d8-00f689815741" />
@@ -60,7 +60,7 @@ Built for **Fabricate Hack Club** as a **70 × 100 cm** tabletop powered by an *
 ├── development/
 ├── photograph/
 ├── hardware/
-│   ├── 3D models/
+│   ├── 3D models/          # Reference only (not 3D printed for final build)
 │   ├── IR receiver/
 │   │   ├── BOM
 │   │   ├── Gerber file
