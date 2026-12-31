@@ -1,3 +1,7 @@
+<img width="1448" height="822" alt="Screenshot 2026-12-23 025530" src="https://github.com/user-attachments/assets/0bb42631-51f4-44a0-acd9-9b812ebc3715" />
+<img width="1252" height="784" alt="Screenshot 2026-12-23 025433" src="https://github.com/user-attachments/assets/ed3e9d4e-c27e-4d18-a8e5-5667e1459d8b" />
+<img width="1086" height="1036" alt="Screenshot 2026-12-23 025507" src="https://github.com/user-attachments/assets/3b268ff7-5a43-4c8b-8461-71f374fbcfb5" />
+<img width="1988" height="1330" alt="Screenshot 2026-12-31 014544" src="https://github.com/user-attachments/assets/e55a40f1-1c50-4f04-8d22-65b02e886409" />
 # Optical Fiberglass Touch-Reactive Table
 
 **Brain:** ESP32  
